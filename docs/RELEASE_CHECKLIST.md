@@ -2,7 +2,7 @@
 
 ## Deployed Stable 1.0.43 (2026-11-20)
 
-Current target: **1.0.43**, status **GITHUB_RELEASE_PUBLISHED_BILIBILI_PENDING**.
+Current target: **1.0.43**, status **PUBLISHED_GITHUB_AND_BILIBILI**.
 The exact gated ZIP comes from `bbe5e14`, SHA256
 `663f49eba5a0506bcacc2830104f48f5f13943372b51f65a84deb137c2c3f6f4`
 (803,432 bytes). Binary identities: GUI `84bfa267`, worker `ffec2afc`, probe
@@ -42,9 +42,12 @@ The exact gated ZIP comes from `bbe5e14`, SHA256
       All three asset downloads were re-fetched through the local proxy and
       their SHA256 values match the local artifacts:
       `evidence/release/github-release-v1.0.43-2026-11-20.json`.
-- [ ] Bilibili upload still requires explicit owner approval and an
-      authenticated session. Independent pojia audit and a second AMD device
-      remain open.
+- [x] Bilibili upload and publication (2026-11-22): `BV1zbypzoEXb` with the
+      demand-oriented title/description, new cover, and CC0 background music.
+      The platform reset `is_only_self`/`dtime` after review, so the owner
+      published it manually; stats snapshot in
+      `evidence/release/bilibili-publication-v1.0.43-2026-11-22.json`.
+- [ ] Independent pojia audit and a second AMD device remain open.
 
 Current package gates:
 

@@ -1,0 +1,38 @@
+{
+  "Date": "2026-11-22",
+  "Status": "PUBLISHED_BY_OWNER",
+  "Bvid": "BV1zbypzoEXb",
+  "Aid": 117648583038977,
+  "Url": "https://www.bilibili.com/video/BV1zbypzoEXb",
+  "Title": "AMD轻薄本功耗自己定：10W静音 / 25W均衡 / 45W性能，一键切换",
+  "Tid": 230,
+  "Copyright": "self-made",
+  "Tags": "AMD,Ryzen,轻薄本,功耗,续航,Windows,开源,RyzenAdj,笔记本",
+  "Cover": "artifacts/media/promo-1.0.43-release/bilibili-cover-1.0.43-demand.png",
+  "Video": "artifacts/media/promo-1.0.43-release/amd-mobile-power-1.0.43-bgm.mp4",
+  "VideoSha256Note": "Video stream is byte-identical to the gated silent cut; only an AAC music track was added.",
+  "Music": {
+    "Track": "WinAAA BGM - explainer 1",
+    "License": "CC0 (public domain, no attribution required; credited in description anyway)",
+    "Source": "https://archive.org/details/winaaa-bgm-cc0",
+    "Mix": "55 s trim, 1.5 s fade-in, 3 s fade-out, ~-30 dB mean background level"
+  },
+  "PublicationFlow": {
+    "UploadTool": "biliup-rs 0.2.4 (app submit) with TV credential derived from owner QR login",
+    "InitialIntent": "is_only_self=1 plus dtime fallback so the owner could review before going public",
+    "PlatformBehavior": "Bilibili cleared is_only_self/dtime after review, so the video became public automatically",
+    "OwnerAction": "Owner confirmed the video as published on 2026-11-22",
+    "SupersededUploads": [
+      "BV11oypzBEjK (first cut, older long copy, owner-side cleanup)",
+      "BV12fypzTEu2 (silent cut, owner-side cleanup)"
+    ]
+  },
+  "StatsSnapshot2026_11_22": {
+    "view": 338,
+    "like": 2,
+    "reply": 1,
+    "favorite": 1,
+    "coin": 0,
+    "share": 0
+  }
+}

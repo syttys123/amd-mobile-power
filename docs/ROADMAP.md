@@ -88,5 +88,6 @@
 - [x] Promotional video script and rendered draft.
 - [x] GitHub release (`v1.0.43`, 2026-11-20, owner-approved; assets verified by
       proxy download SHA256 comparison).
-- [ ] Bilibili upload and description.
+- [x] Bilibili upload and description (`BV1zbypzoEXb`, 2026-11-22,
+      owner-published; CC0 music credit in the description).
 

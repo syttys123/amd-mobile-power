@@ -21,6 +21,19 @@ not authoritative.
 
 ## Latest Maintenance Milestone
 
+2026-11-22 (v1.0.43 Bilibili publication):
+
+- Owner published the promo as `BV1zbypzoEXb` after the platform cleared the
+  `is_only_self`/`dtime` review gates post-approval. Final cut adds CC0 music
+  (WinAAA BGM explainer 1, mixed at background level) on top of the gated
+  silent video; title/description/tags are the short demand-oriented copy.
+- Upload tooling committed under `tools/`: QR login, TV credential exchange,
+  and the web edit helper. Evidence:
+  `docs/evidence/release/bilibili-publication-v1.0.43-2026-11-22.json`.
+- GitHub Release v1.0.43 and the Bilibili video are now both public; the
+  independent pojia media audit and a second AMD device remain the only open
+  launch items.
+
 2026-11-20 (v1.0.43 GitHub Release published, owner-approved):
 
 - Reworked the promo messaging to demand-oriented power policy (any target

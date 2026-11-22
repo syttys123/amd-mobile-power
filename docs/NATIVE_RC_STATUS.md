@@ -1,6 +1,6 @@
 # Native Release Candidate Status
 
-Status: `GITHUB_RELEASE_V1.0.43_PUBLISHED_BILIBILI_PENDING`
+Status: `V1.0.43_PUBLISHED_GITHUB_AND_BILIBILI`
 
 This document tracks the native Rust GUI + C++ worker package and its
 stable-local deployment. `C:\RyzenAdj` currently holds `1.0.43`
