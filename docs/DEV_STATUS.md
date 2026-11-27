@@ -21,6 +21,20 @@ not authoritative.
 
 ## Latest Maintenance Milestone
 
+2026-11-27 22:20 (night policy now 15/15 W):
+
+- User changed the night policy to 15 W on both power lines. Day stays
+  battery 25 W / AC 45 W. Both scheduled tasks
+  (`DirectNightPolicy 2300`, `CurrentPolicy AtLogon`), the script defaults in
+  `restore-current-policy.ps1` / `install-current-policy-task.ps1`, and the
+  boundary contract test were updated together so a reinstall keeps 15 W.
+- Live verification: triggering the night task wrote and read back 15/15 W
+  (`fastSlow=15/15`), then the day task restored 25/45 W
+  (`fastSlow=45/45`). Task results both 0. Evidence:
+  `docs/evidence/hardware/local-night-15w-policy-2026-11-27.json`.
+- `native/test-current-policy-contract.ps1` now expects 15/15 W in the night
+  window and passes 15/15 checks with no failures.
+
 2026-11-22 (v1.0.43 Bilibili publication):
 
 - Owner published the promo as `BV1zbypzoEXb` after the platform cleared the

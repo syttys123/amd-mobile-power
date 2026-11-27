@@ -1,0 +1,28 @@
+{
+  "Date": "2026-11-27",
+  "Status": "APPLIED_AND_VERIFIED",
+  "Change": "Night policy raised from battery/AC 10/10 W to 15/15 W; day policy unchanged at battery 25 W / AC 45 W.",
+  "ScheduledTasks": {
+    "AmdMobilePower DirectNightPolicy 2300": "-BatteryWatts 15 -AcWatts 15",
+    "AmdMobilePower CurrentPolicy AtLogon": "-DayBatteryWatts 25 -DayAcWatts 45 -NightBatteryWatts 15 -NightAcWatts 15 -SkipIfAlreadyApplied"
+  },
+  "ScriptDefaultsUpdated": [
+    "native/restore-current-policy.ps1",
+    "native/install-current-policy-task.ps1"
+  ],
+  "ContractTest": {
+    "Script": "native/test-current-policy-contract.ps1",
+    "ExpectedNightCases": "hour-6/hour-23/hour-0 now expect 15/15",
+    "Verification": "PASS",
+    "Failures": [],
+    "Checks": 15
+  },
+  "LiveVerification": {
+    "NightTriggerAt": "2026-11-27T22:18:52+08:00",
+    "NightLogLine": "PASS battery=15 ac=15 forcedWrite=True enabled=true gui=restarted line=ac observedLine=ac appliedLine=ac fastSlow=15/15",
+    "DayRestoreAt": "2026-11-27T22:20:37+08:00",
+    "DayLogLine": "PASS battery=25 ac=45 forcedWrite=True enabled=true gui=restarted line=ac observedLine=ac appliedLine=ac fastSlow=45/45",
+    "LogPath": "C:\\Users\\SYT\\AppData\\Local\\AmdMobilePower\\maintenance\\direct-policy.log"
+  },
+  "NextScheduledBoundary": "2026-11-27T23:00 applies 15/15 automatically with the updated task arguments."
+}
