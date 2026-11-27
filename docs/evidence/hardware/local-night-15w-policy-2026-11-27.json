@@ -24,5 +24,9 @@
     "DayLogLine": "PASS battery=25 ac=45 forcedWrite=True enabled=true gui=restarted line=ac observedLine=ac appliedLine=ac fastSlow=45/45",
     "LogPath": "C:\\Users\\SYT\\AppData\\Local\\AmdMobilePower\\maintenance\\direct-policy.log"
   },
-  "NextScheduledBoundary": "2026-11-27T23:00 applies 15/15 automatically with the updated task arguments."
+  "AutomaticBoundaryVerification": {
+    "NightSwitch": "2026-11-27T23:00:21+08:00 PASS battery=15 ac=15 forcedWrite=True enabled=true gui=restarted line=ac observedLine=ac appliedLine=ac fastSlow=15/15",
+    "DayRestore": "2026-11-28T07:00:21+08:00 PASS battery=25 ac=45 forcedWrite=True enabled=true gui=restarted line=ac observedLine=ac appliedLine=ac fastSlow=45/45",
+    "Result": "Scheduled boundary applied the new 15 W night policy automatically."
+  }
 }
